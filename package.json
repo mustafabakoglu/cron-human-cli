@@ -1,0 +1,35 @@
+{
+  "name": "cron-human-cli",
+  "version": "1.0.0",
+  "description": "Translate common human schedules into cron expressions and explain cron expressions",
+  "type": "module",
+  "main": "bin/cli.js",
+  "bin": {
+    "cron-human": "./bin/cli.js"
+  },
+  "scripts": {
+    "check": "node bin/cli.js --help"
+  },
+  "keywords": [
+    "cron",
+    "scheduler",
+    "devops",
+    "automation",
+    "cli",
+    "developer-tools",
+    "crontab"
+  ],
+  "author": "mustafabakoglu",
+  "license": "MIT",
+  "homepage": "https://github.com/mustafabakoglu/cron-human-cli#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mustafabakoglu/cron-human-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mustafabakoglu/cron-human-cli/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
